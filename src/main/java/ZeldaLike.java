@@ -25,7 +25,7 @@ public class ZeldaLike extends Application {
         monde = new Pane();
         Scene scene = new Scene(monde, LARGEUR, HAUTEUR);
 
-        primaryStage.setTitle("Zelda Like - Itération 1");
+        primaryStage.setTitle("Zelda Like - Itération ORIGINE 0.0");
         primaryStage.setScene(scene);
         primaryStage.show();
 
